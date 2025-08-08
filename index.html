@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gajapati Tech Summit 2025</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles & Tailwind Config -->
+    <style>
+        /* Custom scrollbar for a more modern look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: #0f172a;
+            background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .speaker-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px rgba(79, 70, 229, 0.5), 0 0 10px rgba(79, 70, 229, 0.3);
+        }
+        .glow-button {
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.6);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 'sans': ['Poppins', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-gray-200 font-sans antialiased">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-sm border-b border-slate-700/50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h2 class="text-2xl font-bold text-white"><span class="text-indigo-400">GTS</span>'25</h2>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-indigo-400 transition duration-300">About</a>
+                <a href="#speakers" class="hover:text-indigo-400 transition duration-300">Speakers</a>
+                <a href="#schedule" class="hover:text-indigo-400 transition duration-300">Schedule</a>
+                <a href="#venue" class="hover:text-indigo-400 transition duration-300">Venue</a>
+            </nav>
+            <a href="#register" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-6 rounded-full transition duration-300 transform hover:scale-105 glow-button">Register Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center relative overflow-hidden">
+            <div class="absolute top-0 -left-1/4 w-full h-full bg-gradient-to-r from-indigo-900/50 to-transparent rounded-full blur-3xl opacity-40 animate-pulse"></div>
+            <div class="absolute bottom-0 -right-1/4 w-full h-full bg-gradient-to-l from-purple-900/50 to-transparent rounded-full blur-3xl opacity-40 animate-pulse" style="animation-delay: 2s;"></div>
+            
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <div data-aos="fade-up">
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-4">
+                        Gajapati <span class="text-indigo-400">Tech Summit</span> 2025
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-300 mb-6 max-w-3xl mx-auto">
+                        Igniting Innovation in the Heart of Odisha. Join us for a day of learning, networking, and inspiration.
+                    </p>
+                    <p class="text-indigo-400 font-semibold text-xl mb-8">
+                        October 25, 2025 | Paralakhemundi, Odisha
+                    </p>
+                </div>
+                <div id="countdown" class="flex justify-center space-x-2 md:space-x-6 text-white" data-aos="fade-up" data-aos-delay="200">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">About The Summit</h2>
+                <div class="w-24 h-1 bg-indigo-500 mx-auto mb-8"></div>
+                <p class="max-w-4xl mx-auto text-gray-300 text-lg">
+                    The Gajapati Tech Summit is the region's premier gathering for tech enthusiasts, students, and entrepreneurs. Our mission is to foster a culture of innovation and collaboration, providing a platform to explore the latest trends in technology, from AI and machine learning to sustainable tech and digital entrepreneurship. Connect with industry leaders, participate in hands-on workshops, and witness groundbreaking ideas come to life.
+                </p>
+            </div>
+        </section>
+
+        <!-- Speakers Section -->
+        <section id="speakers" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white" data-aos="fade-up">Meet Our Speakers</h2>
+                <div class="w-24 h-1 bg-indigo-500 mx-auto mb-12" data-aos="fade-up"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="glass-card rounded-lg p-6 text-center transition duration-300 speaker-card" data-aos="zoom-in-up">
+                        <img src="https://placehold.co/200x200/4338CA/FFFFFF?text=MM" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-indigo-500 object-cover" alt="Speaker Muktikanta Mishra">
+                        <h3 class="text-xl font-bold text-white">Muktikanta Mishra</h3>
+                        <p class="text-indigo-400">President, CUTM</p>
+                    </div>
+                    <div class="glass-card rounded-lg p-6 text-center transition duration-300 speaker-card" data-aos="zoom-in-up" data-aos-delay="100">
+                        <img src="https://placehold.co/200x200/10B981/FFFFFF?text=DNR" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-emerald-500 object-cover" alt="Speaker DN Rao">
+                        <h3 class="text-xl font-bold text-white">Prof. D N Rao</h3>
+                        <p class="text-emerald-400">Vice Chancellor, CUTM</p>
+                    </div>
+                    <div class="glass-card rounded-lg p-6 text-center transition duration-300 speaker-card" data-aos="zoom-in-up" data-aos-delay="200">
+                        <img src="https://placehold.co/200x200/EC4899/FFFFFF?text=GSNR" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-pink-500 object-cover" alt="Speaker GSN Raju">
+                        <h3 class="text-xl font-bold text-white">Prof. G S N Raju</h3>
+                        <p class="text-pink-400">Director, CUTM Vizag</p>
+                    </div>
+                    <div class="glass-card rounded-lg p-6 text-center transition duration-300 speaker-card" data-aos="zoom-in-up" data-aos-delay="300">
+                        <img src="https://placehold.co/200x200/F59E0B/FFFFFF?text=AP" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-amber-500 object-cover" alt="Speaker Anita Patra">
+                        <h3 class="text-xl font-bold text-white">Prof. Anita Patra</h3>
+                        <p class="text-amber-400">Pro-Vice Chancellor, CUTM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-white" data-aos="fade-up">Event Schedule</h2>
+                <div class="w-24 h-1 bg-indigo-500 mx-auto mb-12" data-aos="fade-up"></div>
+                <div class="max-w-3xl mx-auto space-y-8">
+                    <div class="flex items-center glass-card p-6 rounded-lg" data-aos="fade-right">
+                        <div class="bg-indigo-500 text-white rounded-lg p-3 text-center w-24 mr-6 shrink-0">
+                            <div class="font-bold text-lg">09:00</div>
+                            <div class="text-sm">AM</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Registration & Welcome Coffee</h3>
+                            <p class="text-gray-400">Start the day with networking.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center glass-card p-6 rounded-lg" data-aos="fade-left">
+                        <div class="bg-slate-700 text-white rounded-lg p-3 text-center w-24 mr-6 shrink-0">
+                            <div class="font-bold text-lg">10:00</div>
+                            <div class="text-sm">AM</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Keynote: The Future of AI in India</h3>
+                            <p class="text-gray-400">By Muktikanta Mishra</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center glass-card p-6 rounded-lg" data-aos="fade-right">
+                        <div class="bg-slate-700 text-white rounded-lg p-3 text-center w-24 mr-6 shrink-0">
+                            <div class="font-bold text-lg">11:30</div>
+                            <div class="text-sm">AM</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">Panel: Building Sustainable Startups</h3>
+                            <p class="text-gray-400">With our esteemed guests.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Venue Section -->
+        <section id="venue" class="py-20">
+             <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Event Venue</h2>
+                <div class="w-24 h-1 bg-indigo-500 mx-auto mb-8"></div>
+                <div class="glass-card rounded-lg overflow-hidden">
+                    <a href="https://share.google/BxM22VYMi2SfVjJji" target="_blank">
+                        <img src="https://placehold.co/1200x400/1e293b/FFFFFF?text=Click+to+View+Map" alt="Map of Paralakhemundi" class="w-full h-64 object-cover opacity-75 hover:opacity-100 transition-opacity duration-300">
+                    </a>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-white">Centurion University Auditorium</h3>
+                        <p class="text-lg text-indigo-400 mt-2">Paralakhemundi, Gajapati, Odisha, 761211</p>
+                        <p class="text-gray-300 mt-4 max-w-2xl mx-auto">Located at the heart of the city's educational hub, the auditorium provides a state-of-the-art facility for our summit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="register" class="py-20">
+            <div class="container mx-auto px-6 text-center" data-aos="zoom-in">
+                <div id="registration-container" class="glass-card max-w-2xl mx-auto p-8 md:p-12 rounded-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Get Your Ticket</h2>
+                    <div class="w-24 h-1 bg-indigo-500 mx-auto mb-8"></div>
+                    <p class="text-gray-300 text-lg mb-8">
+                        Don't miss out. Seats are limited, so secure your spot today!
+                    </p>
+                    <form id="registration-form" class="max-w-md mx-auto">
+                        <div class="mb-4">
+                            <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 bg-slate-700 text-white border border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+                        </div>
+                        <div class="mb-6">
+                            <input type="email" id="email" placeholder="Your Email" class="w-full px-4 py-3 bg-slate-700 text-white border border-slate-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+                        </div>
+                        <button type="submit" id="submit-button" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 px-10 text-lg rounded-full transition duration-300 transform hover:scale-105 inline-block w-full glow-button">
+                            <span id="button-text">Get My PDF Ticket</span>
+                            <span id="button-loader" class="hidden">Generating...</span>
+                        </button>
+                    </form>
+                </div>
+                <div id="success-message" class="hidden glass-card max-w-2xl mx-auto p-8 md:p-12 rounded-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-green-400">Thank You!</h2>
+                    <p class="text-lg text-gray-300">Your personalized ticket has been downloaded. See you at the summit!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="border-t border-slate-800 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold text-white mb-4">GTS'25</h2>
+            <p class="text-gray-400 mb-6">Follow us on social media for updates!</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <!-- Social Icons would go here -->
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2025 Gajapati Tech Summit. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // Countdown timer Logic
+        const countDownDate = new Date("Oct 25, 2025 09:00:00").getTime();
+        const countdownElement = document.getElementById("countdown");
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            if (countdownElement) {
+                 countdownElement.innerHTML = `
+                    <div class="glass-card p-3 md:p-4 rounded-lg w-20 md:w-24"><div class="text-3xl md:text-4xl font-extrabold">${days}</div><div class="text-xs uppercase text-gray-400">Days</div></div>
+                    <div class="glass-card p-3 md:p-4 rounded-lg w-20 md:w-24"><div class="text-3xl md:text-4xl font-extrabold">${hours}</div><div class="text-xs uppercase text-gray-400">Hours</div></div>
+                    <div class="glass-card p-3 md:p-4 rounded-lg w-20 md:w-24"><div class="text-3xl md:text-4xl font-extrabold">${minutes}</div><div class="text-xs uppercase text-gray-400">Minutes</div></div>
+                    <div class="glass-card p-3 md:p-4 rounded-lg w-20 md:w-24"><div class="text-3xl md:text-4xl font-extrabold">${seconds}</div><div class="text-xs uppercase text-gray-400">Seconds</div></div>`;
+            }
+
+            if (distance < 0) {
+                clearInterval(x);
+                if(countdownElement) countdownElement.innerHTML = "<div class='text-2xl font-bold text-indigo-400'>The Event is Live!</div>";
+            }
+        }, 1000);
+
+        // Smooth Scrolling Logic
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetElement = document.querySelector(this.getAttribute('href'));
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Registration Form Handling for PDF Generation
+        const form = document.getElementById('registration-form');
+        const registrationContainer = document.getElementById('registration-container');
+        const successMessage = document.getElementById('success-message');
+        const submitButton = document.getElementById('submit-button');
+        const buttonText = document.getElementById('button-text');
+        const buttonLoader = document.getElementById('button-loader');
+
+        form.addEventListener('submit', async function(event) {
+            event.preventDefault();
+            
+            buttonText.classList.add('hidden');
+            buttonLoader.classList.remove('hidden');
+            submitButton.disabled = true;
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+
+            try {
+                // This path will work once deployed on Netlify
+                const response = await fetch('/.netlify/functions/generate-pdf', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Server error: ${response.statusText}`);
+                }
+
+                const pdfBlob = await response.blob();
+                
+                const url = window.URL.createObjectURL(pdfBlob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.setAttribute('download', `GTS2025_Ticket_${name.replace(/ /g, "_")}.pdf`);
+                document.body.appendChild(link);
+                link.click();
+                link.parentNode.removeChild(link);
+
+                registrationContainer.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+
+            } catch (error) {
+                console.error('Failed to generate PDF:', error);
+                alert('Sorry, something went wrong. Please try again.');
+            } finally {
+                buttonText.classList.remove('hidden');
+                buttonLoader.classList.add('hidden');
+                submitButton.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
